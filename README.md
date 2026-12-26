@@ -124,4 +124,4 @@ Measured empirical means were fitted into a 100-point single-diode model (`kv = 
 - **Mikhylan E. Husain** — Datasheet-free MATLAB single-diode PV simulation
 - **R-jhay P. Umayam**
 
-**Course Adviser:** Engr. Paulo E. Tindogan — Department of Electronics and Computer Engineering Technology, Polytechnic University of the Philippines – Institute of Technology (PUP ITECH).
+Department of Electronics and Computer Engineering Technology, Polytechnic University of the Philippines – Institute of Technology (PUP ITECH).
